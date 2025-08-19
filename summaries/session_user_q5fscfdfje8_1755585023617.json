@@ -1,0 +1,74 @@
+{
+  "sessionID": "session_user_q5fscfdfje8_1755585023617",
+  "userID": "user_q5fscfdfje8",
+  "startTime": "2025-08-19T06:30:23.618Z",
+  "durationSeconds": 14,
+  "userJourney": [
+    {
+      "url": "http://localhost:3000/products",
+      "timestamp": "2025-08-19T06:30:23.729Z",
+      "timeOffsetSeconds": 0
+    }
+  ],
+  "clicks": [
+    {
+      "x": 511,
+      "y": 335,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 219",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:26.253Z",
+      "timeOffsetSeconds": 3
+    },
+    {
+      "x": 512,
+      "y": 353,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 239",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:26.793Z",
+      "timeOffsetSeconds": 3
+    },
+    {
+      "x": 862,
+      "y": 459,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 599",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:33.332Z",
+      "timeOffsetSeconds": 10
+    },
+    {
+      "x": 1258,
+      "y": 30,
+      "element": {
+        "tagName": "a",
+        "text": "Open SKG",
+        "id": null,
+        "classes": [
+          "ml-4",
+          "px-3",
+          "py-2",
+          "bg-gray-700",
+          "text-white",
+          "text-sm",
+          "font-semibold",
+          "rounded-md",
+          "hover:bg-gray-800",
+          "transition"
+        ]
+      },
+      "timestamp": "2025-08-19T06:30:37.243Z",
+      "timeOffsetSeconds": 14
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Watches | EvolveAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-2xl font-bold text-gray-900">EvolveAI</a>
+            <nav class="hidden md:flex items-center space-x-4">
+                <a href="/" class="nav-link text-gray-600 hover:text-gray-900">Home</a>
+                <div class="relative" id="products-dropdown-container">
+                    <button id="products-dropdown-button" class="nav-link text-gray-900 font-semibold flex items-center">
+                        Collection
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="products-dropdown-menu" class="absolute left-0 w-48 bg-white rounded-md shadow-lg py-1 hidden">
+                        <a href="/products" class="block px-4 py-2 text-sm text-gray-700 bg-gray-100">Watches</a>
+                        <a href="/straps" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Straps</a>
+                    </div>
+                </div>
+                <a href="/#profile" class="nav-link text-gray-600 hover:text-gray-900">Profile</a>
+                <a href="/#utilities" class="nav-link text-gray-600 hover:text-gray-900">Utilities</a>
+            </nav>
+            <div class="flex items-center">
+                 <input type="search" id="search-bar" placeholder="Search watches..." class="px-4 py-2 border rounded-md">
+                 <button id="search-button" class="ml-2 px-4 py-2 bg-blue-600 text-white rounded-md">Search</button>
+                 <!-- Cart Icon -->
+                <button id="cart-button" class="ml-4 text-gray-600 hover:text-gray-900 relative">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center hidden">0</span>
+                </button>
+                 <!-- SKG Button -->
+                <a href="http://localhost:7474" target="_blank" class="ml-4 px-3 py-2 bg-gray-700 text-white text-sm font-semibold rounded-md hover:bg-gray-800 transition">
+                    Open SKG
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+        <section id="products" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Watch Collection</h2>
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 min-h-[400px]">
+                <p id="loading-products" class="text-center col-span-full">Loading watches...</p>
+            </div>
+            <div id="pagination-controls" class="flex justify-center items-center mt-12 space-x-4">
+                <button id="prev-button" class="pagination-button">Previous</button>
+                <span id="page-indicator" class="text-gray-700 font-medium">Page 1</span>
+                <button id="next-button" class="pagination-button">Next</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="fixed inset-0 bg-black bg-opacity-60 hidden items-center justify-center z-50 p-4">
+        <div id="modal-content" class="bg-white rounded-lg shadow-2xl w-full max-w-2xl max-h-full overflow-y-auto relative"></div>
+    </div>
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="fixed inset-0 bg-black bg-opacity-60 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-lg shadow-2xl w-full max-w-lg max-h-full flex flex-col">
+            <div class="flex justify-between items-center p-4 border-b">
+                <h2 class="text-2xl font-bold">Your Cart</h2>
+                <button id="close-cart-modal" class="text-gray-500 hover:text-gray-800 text-2xl">&times;</button>
+            </div>
+            <div id="cart-items" class="p-6 overflow-y-auto"></div>
+            <div class="p-4 border-t bg-gray-50">
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-xl font-bold">Total:</span>
+                    <span id="cart-total" class="text-xl font-bold">$0.00</span>
+                </div>
+                <button id="clear-cart-button" class="w-full bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 transition">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300">
+        Item added to cart!
+    </div>
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 EvolveAI. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Recorder Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/rrweb@latest/dist/rrweb-all.min.js"></script>
+    <script src="/recorder.js"></script>
+       
+    <!-- Main Application Script -->
+    <script src="/script.js"></script>
+</body>
+</html>

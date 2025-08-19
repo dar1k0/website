@@ -1,0 +1,342 @@
+{
+  "watches": [
+    {
+      "id": 1,
+      "name": "RLX Submariner",
+      "description": "The quintessential diver's watch.",
+      "imageUrl": "https://placehold.co/400x300/3498db/ffffff?text=RLX",
+      "price": 9500,
+      "color": "Blue",
+      "strapType": "Oyster Steel",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Automatic",
+      "waterResistance": "300m"
+    },
+    {
+      "id": 2,
+      "name": "PTK PHL Nautilus",
+      "description": "Elegance and sportiness combined.",
+      "imageUrl": "https://placehold.co/400x300/2ecc71/ffffff?text=PTK+PHL",
+      "price": 55000,
+      "color": "Green",
+      "strapType": "Integrated Bracelet",
+      "caseMaterial": "Rose Gold",
+      "movement": "Automatic",
+      "waterResistance": "120m"
+    },
+    {
+      "id": 3,
+      "name": "Fossil Grant",
+      "description": "A classic chronograph with a modern twist.",
+      "imageUrl": "https://placehold.co/400x300/e74c3c/ffffff?text=Fossil",
+      "price": 150,
+      "color": "Red Accent",
+      "strapType": "Leather",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Quartz",
+      "waterResistance": "50m"
+    },
+    {
+      "id": 4,
+      "name": "RDO Centrix",
+      "description": "Master of materials, light and comfortable.",
+      "imageUrl": "https://placehold.co/400x300/f1c40f/ffffff?text=RDO",
+      "price": 2200,
+      "color": "Gold & Black",
+      "strapType": "Ceramic",
+      "caseMaterial": "Ceramic",
+      "movement": "Automatic",
+      "waterResistance": "30m"
+    },
+    {
+      "id": 5,
+      "name": "Omega Speedmaster",
+      "description": "The legendary Moonwatch.",
+      "imageUrl": "https://placehold.co/400x300/9b59b6/ffffff?text=Omega",
+      "price": 6300,
+      "color": "Purple Dial",
+      "strapType": "Steel Bracelet",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Manual-winding",
+      "waterResistance": "50m"
+    },
+    {
+      "id": 6,
+      "name": "TAG Heuer Carrera",
+      "description": "Born on the racetrack.",
+      "imageUrl": "https://placehold.co/400x300/34495e/ffffff?text=TAG+Heuer",
+      "price": 5800,
+      "color": "Midnight Black",
+      "strapType": "Alligator Leather",
+      "caseMaterial": "Titanium",
+      "movement": "Automatic Chronograph",
+      "waterResistance": "100m"
+    },
+    {
+      "id": 7,
+      "name": "Seiko Prospex",
+      "description": "A reliable companion for any adventure.",
+      "imageUrl": "https://placehold.co/400x300/1abc9c/ffffff?text=Seiko",
+      "price": 475,
+      "color": "Aqua Blue",
+      "strapType": "Silicone",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Automatic",
+      "waterResistance": "200m"
+    },
+    {
+      "id": 8,
+      "name": "Citizen Eco-Drive",
+      "description": "Powered by any light source.",
+      "imageUrl": "https://placehold.co/400x300/e67e22/ffffff?text=Citizen",
+      "price": 350,
+      "color": "Orange Dial",
+      "strapType": "Canvas",
+      "caseMaterial": "Super Titanium",
+      "movement": "Eco-Drive (Solar)",
+      "waterResistance": "100m"
+    },
+    {
+      "id": 9,
+      "name": "Tissot PRX",
+      "description": "A modern classic with a retro design.",
+      "imageUrl": "https://placehold.co/400x300/ecf0f1/000000?text=Tissot",
+      "price": 375,
+      "color": "Silver",
+      "strapType": "Integrated Bracelet",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Quartz",
+      "waterResistance": "100m"
+    },
+    {
+      "id": 10,
+      "name": "Casio G-Shock",
+      "description": "The ultimate tough watch.",
+      "imageUrl": "https://placehold.co/400x300/95a5a6/ffffff?text=Casio",
+      "price": 110,
+      "color": "Granite Gray",
+      "strapType": "Resin",
+      "caseMaterial": "Resin",
+      "movement": "Digital",
+      "waterResistance": "200m"
+    },
+    {
+      "id": 11,
+      "name": "Audemars Piguet Royal Oak",
+      "description": "A revolutionary luxury sports watch.",
+      "imageUrl": "https://placehold.co/400x300/c0392b/ffffff?text=AP",
+      "price": 45000,
+      "color": "Crimson Red",
+      "strapType": "Integrated Bracelet",
+      "caseMaterial": "Stainless Steel",
+      "movement": "Automatic",
+      "waterResistance": "50m"
+    },
+    {
+      "id": 12,
+      "name": "IWC Pilot's Watch",
+      "description": "Precision engineering for the cockpit.",
+      "imageUrl": "https://placehold.co/400x300/16a085/ffffff?text=IWC",
+      "price": 4500,
+      "color": "Forest Green",
+      "strapType": "Calfskin Leather",
+      "caseMaterial": "Bronze",
+      "movement": "Automatic",
+      "waterResistance": "60m"
+    },
+    {
+      "id": 13,
+      "name": "Cartier Tank",
+      "description": "An icon of modern watchmaking.",
+      "imageUrl": "https://placehold.co/400x300/8e44ad/ffffff?text=Cartier",
+      "price": 3750,
+      "color": "Royal Purple Strap",
+      "strapType": "Alligator Leather",
+      "caseMaterial": "Yellow Gold",
+      "movement": "Quartz",
+      "waterResistance": "30m"
+    }
+  ],
+  "straps": [
+    {
+      "id": 101,
+      "name": "Classic Leather Strap",
+      "description": "A high-quality genuine leather strap.",
+      "imageUrl": "https://placehold.co/400x300/8d6e63/ffffff?text=Leather+Strap",
+      "price": 75,
+      "material": "Leather",
+      "color": "Brown"
+    },
+    {
+      "id": 102,
+      "name": "Silicone Sport Strap",
+      "description": "Durable and waterproof for an active lifestyle.",
+      "imageUrl": "https://placehold.co/400x300/f4511e/ffffff?text=Silicone+Strap",
+      "price": 45,
+      "material": "Silicone",
+      "color": "Orange"
+    },
+    {
+      "id": 103,
+      "name": "Nylon NATO Strap",
+      "description": "Versatile, comfortable, and secure.",
+      "imageUrl": "https://placehold.co/400x300/546e7a/ffffff?text=NATO+Strap",
+      "price": 30,
+      "material": "Nylon",
+      "color": "Gray & Black"
+    },
+    {
+      "id": 104,
+      "name": "Milanese Loop Strap",
+      "description": "Infinitely adjustable and elegantly modern.",
+      "imageUrl": "https://placehold.co/400x300/bdbdbd/000000?text=Milanese+Loop",
+      "price": 90,
+      "material": "Stainless Steel Mesh",
+      "color": "Silver"
+    }
+  ],
+  "users": [
+    {
+      "email": "hi@trsr.com",
+      "password": "i 123"
+    },
+    {
+      "email": "itsshiv99@gmail.com",
+      "password": "test"
+    },
+    {
+      "email": "tst@ine.com",
+      "password": "test"
+    },
+    {
+      "email": "test@test.com",
+      "password": "1234"
+    },
+    {
+      "email": "test1@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test3@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test4@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test5@test.com",
+      "password": "13"
+    },
+    {
+      "email": "testt@test.com",
+      "password": "14"
+    },
+    {
+      "email": "test6@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test7@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test8@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test9@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test13@test.com",
+      "password": "131313"
+    },
+    {
+      "email": "test@test13.com",
+      "password": "13"
+    },
+    {
+      "email": "test15@test.com",
+      "password": "1234"
+    },
+    {
+      "email": "test76@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test67@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test1313@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test123@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test@te12st.com",
+      "password": "12"
+    },
+    {
+      "email": "test@122test.com",
+      "password": "12"
+    },
+    {
+      "email": "test@54test.com",
+      "password": "13"
+    },
+    {
+      "email": "test@31test.com",
+      "password": "13"
+    },
+    {
+      "email": "test@3131test.com",
+      "password": "1331313"
+    },
+    {
+      "email": "test3113@test.com",
+      "password": "1331331"
+    },
+    {
+      "email": "test13131@test.com",
+      "password": "133133"
+    },
+    {
+      "email": "test133131@test.com",
+      "password": "13"
+    },
+    {
+      "email": "test133331@test.com",
+      "password": "133131313"
+    },
+    {
+      "email": "test3131313111@test.com",
+      "password": "131313"
+    },
+    {
+      "email": "test31113313@test.com",
+      "password": "131313313"
+    },
+    {
+      "email": "tes133t@test.com",
+      "password": "13"
+    }
+  ],
+  "cart": [
+    {
+      "productId": 2,
+      "name": "PTK PHL Nautilus",
+      "price": 55000,
+      "quantity": 1
+    },
+    {
+      "productId": 11,
+      "name": "Audemars Piguet Royal Oak",
+      "price": 45000,
+      "quantity": 1
+    }
+  ]
+}

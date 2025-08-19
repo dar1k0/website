@@ -1,0 +1,62 @@
+/* Custom styles to complement Tailwind CSS */
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Dropdown Menu */
+#products-dropdown-container:hover #products-dropdown-menu {
+    display: block;
+}
+
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card > div:first-child {
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Status Message Styles */
+.status-message.success {
+    color: #16a085;
+}
+
+.status-message.error {
+    color: #c0392b;
+}
+
+/* Pagination Button Styles */
+.pagination-button:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Utility Button Styles */
+.utility-button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 500;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.utility-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Modal Styles */
+#product-modal, #cart-modal {
+    display: none; /* Initially hidden */
+}
+#product-modal.flex, #cart-modal.flex {
+    display: flex; /* Show when active */
+}

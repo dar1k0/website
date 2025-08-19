@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session Replay Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/rrweb-player@latest/dist/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: sans-serif; }
+        #player-wrapper { border: 1px solid #ccc; border-radius: 8px; overflow: hidden; background: white; }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+
+    <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+        <h1 class="text-3xl font-bold mb-4">Local Session Replays</h1>
+        <p class="mb-6 text-gray-600">Select a session from the dropdown to play it back.</p>
+
+        <div class="flex items-center gap-4 mb-6">
+            <select id="session-select" class="flex-grow p-2 border rounded-md">
+                <option value="">-- Loading sessions... --</option>
+            </select>
+            <button id="clear-recordings" class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 transition">Clear All Recordings</button>
+        </div>
+
+        <div id="player-wrapper" class="min-h-[600px]">
+            <!-- The rrweb player will be mounted here -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/rrweb-player@latest/dist/index.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sessionSelect = document.getElementById('session-select');
+            const playerWrapper = document.getElementById('player-wrapper');
+            const clearButton = document.getElementById('clear-recordings');
+            let playerInstance = null;
+
+            async function loadSessions() {
+                try {
+                    const response = await fetch('/api/sessions');
+                    const sessions = await response.json();
+                    sessionSelect.innerHTML = '<option value="">-- Select a session to replay --</option>';
+                    sessions.forEach(session => {
+                        const option = document.createElement('option');
+                        option.value = session.file;
+                        const date = new Date(session.startTime).toLocaleString();
+                        option.textContent = `Session from ${date} (User: ${session.userID})`;
+                        sessionSelect.appendChild(option);
+                    });
+                } catch (error) {
+                    sessionSelect.innerHTML = '<option value="">Could not load sessions</option>';
+                    console.error("Error loading sessions:", error);
+                }
+            }
+
+            sessionSelect.addEventListener('change', async () => {
+                const sessionFile = sessionSelect.value;
+                if (!sessionFile) {
+                    playerWrapper.innerHTML = '';
+                    return;
+                }
+
+                try {
+                    const response = await fetch(`/sessions/${sessionFile}`);
+                    const sessionData = await response.json();
+
+                    if (playerInstance) {
+                        playerInstance.pause();
+                    }
+                    playerWrapper.innerHTML = '';
+
+                    playerInstance = new rrwebPlayer({
+                        target: playerWrapper,
+                        props: {
+                            events: sessionData.events,
+                            autoPlay: true,
+                            showController: true,
+                        },
+                    });
+                } catch (error) {
+                    playerWrapper.innerHTML = '<p class="text-red-500 p-4">Error loading session.</p>';
+                    console.error("Error initializing player:", error);
+                }
+            });
+            
+            // FIX: Changed the fetch call to the correct endpoint
+            clearButton.addEventListener('click', async () => {
+                if (confirm('Are you sure you want to delete ALL local session recordings? This cannot be undone.')) {
+                    try {
+                        const response = await fetch('/api/sessions', { method: 'DELETE' });
+                        if (!response.ok) throw new Error('Failed to clear sessions.');
+                        
+                        alert('All recordings have been cleared.');
+                        loadSessions(); // Refresh the list
+                        playerWrapper.innerHTML = ''; // Clear player
+                    } catch (error) {
+                        alert('Error: Could not clear recordings.');
+                        console.error(error);
+                    }
+                }
+            });
+
+            loadSessions();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "sessionID": "session_user_q5fscfdfje8_1755584886541",
+  "userID": "user_q5fscfdfje8",
+  "startTime": "2025-08-19T06:30:15.604Z",
+  "durationSeconds": 7,
+  "userJourney": [],
+  "clicks": [
+    {
+      "x": 474,
+      "y": 38,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 40",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:16.445Z",
+      "timeOffsetSeconds": 1
+    },
+    {
+      "x": 562,
+      "y": 41,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 56",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:17.462Z",
+      "timeOffsetSeconds": 2
+    },
+    {
+      "x": 617,
+      "y": 44,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 59",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:18.252Z",
+      "timeOffsetSeconds": 3
+    },
+    {
+      "x": 537,
+      "y": 264,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 160",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:19.721Z",
+      "timeOffsetSeconds": 4
+    },
+    {
+      "x": 657,
+      "y": 304,
+      "element": {
+        "tagName": "Unknown",
+        "text": "Node ID 103",
+        "id": null,
+        "classes": []
+      },
+      "timestamp": "2025-08-19T06:30:22.187Z",
+      "timeOffsetSeconds": 7
+    }
+  ]
+}

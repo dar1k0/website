@@ -1,0 +1,201 @@
+{
+  "userID": "user_q5fscfdfje8",
+  "sessionID": "session_user_q5fscfdfje8_1755584886541",
+  "startTime": 1755585015604,
+  "events": [
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 667,
+            "y": 172,
+            "id": 95,
+            "timeOffset": -450
+          },
+          {
+            "x": 662,
+            "y": 238,
+            "id": 95,
+            "timeOffset": -398
+          },
+          {
+            "x": 663,
+            "y": 235,
+            "id": 97,
+            "timeOffset": -347
+          },
+          {
+            "x": 748,
+            "y": 98,
+            "id": 91,
+            "timeOffset": -283
+          },
+          {
+            "x": 817,
+            "y": 92,
+            "id": 91,
+            "timeOffset": -233
+          },
+          {
+            "x": 864,
+            "y": 101,
+            "id": 91,
+            "timeOffset": -183
+          },
+          {
+            "x": 873,
+            "y": 108,
+            "id": 95,
+            "timeOffset": -123
+          },
+          {
+            "x": 872,
+            "y": 118,
+            "id": 95,
+            "timeOffset": -66
+          },
+          {
+            "x": 840,
+            "y": 130,
+            "id": 95,
+            "timeOffset": -17
+          }
+        ]
+      },
+      "timestamp": 1755585015604,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 0,
+        "texts": [],
+        "attributes": [
+          {
+            "id": 46,
+            "attributes": {
+              "class": "absolute left-0 w-48 bg-white rounded-md shadow-lg py-1"
+            }
+          }
+        ],
+        "removes": [],
+        "adds": []
+      },
+      "timestamp": 1755585015926,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 1,
+        "positions": [
+          {
+            "x": 794,
+            "y": 126,
+            "id": 95,
+            "timeOffset": -467
+          },
+          {
+            "x": 725,
+            "y": 101,
+            "id": 91,
+            "timeOffset": -416
+          },
+          {
+            "x": 642,
+            "y": 75,
+            "id": 91,
+            "timeOffset": -366
+          },
+          {
+            "x": 563,
+            "y": 67,
+            "id": 28,
+            "timeOffset": -301
+          },
+          {
+            "x": 554,
+            "y": 64,
+            "id": 28,
+            "timeOffset": -251
+          },
+          {
+            "x": 528,
+            "y": 52,
+            "id": 28,
+            "timeOffset": -201
+          },
+          {
+            "x": 496,
+            "y": 41,
+            "id": 40,
+            "timeOffset": -150
+          },
+          {
+            "x": 475,
+            "y": 38,
+            "id": 40,
+            "timeOffset": -100
+          }
+        ]
+      },
+      "timestamp": 1755585016105,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 1,
+        "id": 40,
+        "x": 474,
+        "y": 38
+      },
+      "timestamp": 1755585016222,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 5,
+        "id": 40
+      },
+      "timestamp": 1755585016224,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 0,
+        "id": 40,
+        "x": 474,
+        "y": 38
+      },
+      "timestamp": 1755585016444,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    },
+    {
+      "type": 3,
+      "data": {
+        "source": 2,
+        "type": 2,
+        "id": 40,
+        "x": 474,
+        "y": 38
+      },
+      "timestamp": 1755585016445,
+      "sessionID": "session_user_q5fscfdfje8_1755584886541",
+      "userID": "user_q5fscfdfje8"
+    }
+  ]
+}

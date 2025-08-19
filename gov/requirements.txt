@@ -1,0 +1,8 @@
+requests
+python-dotenv
+cryptography
+firebase-admin
+langchain-openai
+langchain
+langchain-core
+langchain-neo4j

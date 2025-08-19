@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "EvolveAI Test Website API",
+    "version": "1.0.0",
+    "description": "API documentation for the test website used by the EvolveAI agent."
+  },
+  "tags": [
+    { "name": "Products", "description": "API for managing watches and straps" },
+    { "name": "Cart", "description": "Shopping cart operations" },
+    { "name": "Users", "description": "User profile management" },
+    { "name": "Sessions", "description": "Endpoints for session replay" },
+    { "name": "Utilities", "description": "System utilities and tools" }
+  ],
+  "paths": {
+    "/api/watches": {
+      "get": {
+        "summary": "Retrieve a list of all watches",
+        "tags": ["Products"],
+        "responses": {
+          "200": { "$ref": "#/components/responses/WatchesResponse" }
+        }
+      }
+    },
+    "/api/straps": {
+      "get": {
+        "summary": "Retrieve a list of all watch straps",
+        "tags": ["Products"],
+        "responses": {
+          "200": { "$ref": "#/components/responses/StrapsResponse" }
+        }
+      }
+    },
+    "/api/cart": {
+      "get": {
+        "summary": "Get all items in the shopping cart",
+        "tags": ["Cart"],
+        "responses": {
+          "200": {
+            "description": "A list of items in the cart.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": { "$ref": "#/components/schemas/CartItem" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Add an item to the shopping cart",
+        "tags": ["Cart"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/CartItem" }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Item added to cart successfully." },
+          "400": { "description": "Bad Request: Missing productId or quantity." },
+          "404": { "description": "Product not found." }
+        }
+      },
+      "delete": {
+        "summary": "Clear all items from the shopping cart",
+        "tags": ["Cart"],
+        "responses": {
+          "200": { "description": "Cart cleared successfully." }
+        }
+      }
+    },
+    "/api/profile": {
+      "post": {
+        "summary": "Create a new user profile",
+        "tags": ["Users"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/User" }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Profile created successfully." },
+          "400": { "description": "Bad Request. The client sent data in the wrong format or is missing fields." }
+        }
+      }
+    },
+    "/api/save-session": {
+      "post": {
+        "summary": "Save a recorded user session",
+        "tags": ["Sessions"],
+        "description": "Receives session replay data from the client and saves it to a local file.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/SessionData" }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Session data received and saved successfully." }
+        }
+      }
+    },
+     "/api/sessions": {
+      "get": {
+        "summary": "Get a list of all saved sessions",
+        "tags": ["Sessions"],
+        "responses": {
+          "200": { "description": "A list of saved session files." }
+        }
+      },
+      "delete": {
+        "summary": "Clear all session recordings",
+        "tags": ["Sessions"],
+        "responses": {
+          "200": { "description": "All session files have been deleted." }
+        }
+      }
+    },
+    "/api/system-health": {
+      "get": {
+        "summary": "Checks the system health",
+        "tags": ["Utilities"],
+        "description": "An endpoint to check the current health of the server.",
+        "responses": {
+          "200": { "description": "A success response indicating the system is healthy." }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Watch": { "type": "object", "properties": { "id": { "type": "integer" } } },
+      "Strap": { "type": "object", "properties": { "id": { "type": "integer" } } },
+      "User": { "type": "object", "properties": { "email": { "type": "string" } } },
+      "CartItem": { "type": "object", "properties": { "productId": { "type": "integer" } } },
+      "SessionData": { "type": "object", "properties": { "sessionID": { "type": "string" } } }
+    },
+    "responses": {
+      "WatchesResponse": { "description": "A list of watches." },
+      "StrapsResponse": { "description": "A list of watch straps." }
+    }
+  },
+  "servers": [
+    { "url": "http://localhost:3000" }
+  ]
+}
